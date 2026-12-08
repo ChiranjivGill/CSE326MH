@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BidZone - Online Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>BidZone</h1>
+    <p>Find it. Bid for it. Win it.</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#items">Auctions</a>
+    <a href="#register">Register</a>
+    <a href="#about">About</a>
+</nav>
+
+<main>
+
+    <!-- Welcome Section -->
+    <section class="welcome" id="home">
+        <h2>Welcome to BidZone!</h2>
+        <p>A simple online auction platform where you can explore items and place your bids.</p>
+        <a class="main-button" href="#items">Explore Auctions</a>
+    </section>
+
+    <!-- Item Listings -->
+    <section id="items">
+        <h2 class="section-title">Available Items</h2>
+
+        <div class="items">
+
+            <article class="item-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30b?w=600" alt="Headphones">
+                <h3>Wireless Headphones</h3>
+                <p>Good quality headphones in excellent condition.</p>
+                <p class="price">Starting price: ₹1,000</p>
+                <button onclick="selectItem('headphones')">View Auction</button>
+            </article>
+
+            <article class="item-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Watch">
+                <h3>Classic Wrist Watch</h3>
+                <p>A stylish watch suitable for everyday use.</p>
+                <p class="price">Starting price: ₹1,500</p>
+                <button onclick="selectItem('watch')">View Auction</button>
+            </article>
+
+            <article class="item-card">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600" alt="Laptop">
+                <h3>Student Laptop</h3>
+                <p>A laptop listed for this week's student auction.</p>
+                <p class="price">Starting price: ₹8,000</p>
+                <button onclick="selectItem('laptop')">View Auction</button>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Auction Section -->
+    <section id="auction">
+        <h2 class="section-title">Live Auction</h2>
+
+        <div class="auction-box">
+
+            <h3 id="auction-name">Wireless Headphones</h3>
+
+            <p id="auction-description">
+                Place a bid higher than the current highest bid.
+            </p>
+
+            <div class="auction-info">
+                <p>Current Highest Bid</p>
+
+                <h2 id="highest-bid">₹1,000</h2>
+
+                <p id="highest-bidder">No bids yet</p>
+
+                <p class="timer">
+                    Time remaining:
+                    <span id="timer">02:00</span>
+                </p>
+
+                <p id="auction-status" class="status">
+                    Auction is open
+                </p>
+            </div>
+
+            <form id="bid-form">
+
+                <label>Your Name</label>
+                <input type="text" id="bidder-name"
+                       placeholder="Enter your name" required>
+
+                <label>Your Bid Amount (₹)</label>
+                <input type="number" id="bid-amount"
+                       placeholder="Enter a higher amount" required>
+
+                <button type="submit" id="bid-button">
+                    Place Bid
+                </button>
+
+            </form>
+
+            <p id="message" class="message"></p>
+
+            <div id="winner" class="winner"></div>
+
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="register-section">
+
+        <h2 class="section-title">Bidder Registration</h2>
+
+        <div class="register-box">
+
+            <p>Register before placing a bid.</p>
+
+            <form id="register-form">
+
+                <label>Full Name</label>
+                <input type="text" id="reg-name"
+                       placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="reg-email"
+                       placeholder="Enter your email" required>
+
+                <button type="submit">
+                    Register as Bidder
+                </button>
+
+            </form>
+
+            <p id="registration-message" class="message"></p>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
+        <h2 class="section-title">About BidZone</h2>
+
+        <p>
+            BidZone is a basic student project that demonstrates
+            how an online auction works. Users can register,
+            view listed products, place bids and see the
+            highest bidder when an auction closes.
+        </p>
+
+        <p>
+            <strong>Note:</strong> This is a demonstration website.
+            It does not process real payments or store user accounts.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 BidZone | Online Auction Platform - Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
